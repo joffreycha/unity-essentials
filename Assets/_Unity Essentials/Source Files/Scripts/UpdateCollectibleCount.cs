@@ -41,6 +41,6 @@ public class UpdateCollectibleCount : MonoBehaviour
         }
 
         // Update the collectible count display
-        collectibleText.text = $"Collectibles remaining: {totalCollectibles}";
+        collectibleText.text = $"Etoiles restantes : {totalCollectibles}";
     }
 }
